@@ -145,7 +145,7 @@ class FcmFirebaseServiceProvider extends ServiceProvider
      * @throws InvalidConfiguration exception or null
      * @see  \Tocaan\FcmFirebase\Exceptions\InvalidConfiguration
      */
-    protected function guardAgainstInvalidConfiguration(array $config = null)
+    protected function guardAgainstInvalidConfiguration(?array $config = null)
     {
 
     }
